@@ -1,0 +1,12 @@
+[
+  {
+    "id": "2",
+    "name": "Prime Motors",
+    "rating": 4.3,
+    "isOpen": false,
+    "openedDate": "2010-01-20",
+    "locations": [
+      "Брест"
+    ]
+  }
+]
